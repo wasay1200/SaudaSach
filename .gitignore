@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+data/raw/
+data/noise/audio/
+data/cache/
+*.part
+*.log
+.DS_Store
+
+# Keep the original academic document out of public commits.
+docs/SRS_source_snapshot.txt
+
+data/staging_*/
+
+/reports/test_predictions.csv
+
+/reference_run/

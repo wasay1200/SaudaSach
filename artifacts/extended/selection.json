@@ -1,0 +1,45 @@
+{
+  "best_tcn": "tcn_augmented_seed123",
+  "criterion": "highest mean development balanced accuracy at zero (same rule as the first study)",
+  "all_tcn": [
+    [
+      0.8270833333333334,
+      "tcn_augmented_seed123"
+    ],
+    [
+      0.818125,
+      "tcn_augmented_seed2024"
+    ],
+    [
+      0.809375,
+      "tcn_augmented_seed42"
+    ],
+    [
+      0.7647916666666666,
+      "tcn_ordinary_seed123"
+    ],
+    [
+      0.7602083333333334,
+      "tcn_ordinary_seed2024"
+    ],
+    [
+      0.7377083333333334,
+      "tcn_ordinary_seed42"
+    ]
+  ],
+  "weight_hashes": {
+    "artifacts/extended/cnn_augmented_without_tacotron_seed123/weights.pt": "57a8f4f67c02af2deeb9a2dea483edb363792cbc4643aabbc5f3bfa7078b8fb5",
+    "artifacts/extended/cnn_augmented_without_tacotron_seed2024/weights.pt": "96261167ca6b7f73a236de2a1c1c69560b82d797860ce2d7e5f0388acc27ccb7",
+    "artifacts/extended/cnn_augmented_without_tacotron_seed42/weights.pt": "4b9e507bd89e97f92bebbdcd700e7351cc012dd300e947d6874d78079c5a8014",
+    "artifacts/extended/cnn_augmented_without_tts_seed123/weights.pt": "51028b3c08f7caf358bd02e5ab57363d1033e5e690b2b4e2ff7235e23528d666",
+    "artifacts/extended/cnn_augmented_without_tts_seed2024/weights.pt": "36ddf6c77a0bd8a6ed814c1ba46442b9b0305ce1df3e041622a9982c13d8ae5f",
+    "artifacts/extended/cnn_augmented_without_tts_seed42/weights.pt": "224b8f5f4402529acc4e46d906d54e4a78c37f6697903bae735ee435ebda2f2c",
+    "artifacts/extended/tcn_augmented_seed123/weights.pt": "863f0f1f8e409409e6649af53c799a9ada19521eb095559eec4c7141f5dbae9a",
+    "artifacts/extended/tcn_augmented_seed2024/weights.pt": "683c866409ca7a16e00e4d2d29723d1eccd7b37c6872ff2f96207cfce6a75d3c",
+    "artifacts/extended/tcn_augmented_seed42/weights.pt": "67df8950b49741862c67e901a662974282140daeb0dbcd75cc104ddda5df2c79",
+    "artifacts/extended/tcn_ordinary_seed123/weights.pt": "d1124aae8da1bf7dbd16536ed9c04074ada61aad1ea68a2ff38aa39190944aef",
+    "artifacts/extended/tcn_ordinary_seed2024/weights.pt": "f6bcc1c4c96eb95017a89df62ba8a36f84a397e9b17727b464a9f08e15ab0b2c",
+    "artifacts/extended/tcn_ordinary_seed42/weights.pt": "677f4cd735420569d43f88e6f7ffbc778a88ee73c3fb7ddf675a6f4dec7414ea"
+  },
+  "final_test_seen_for_these_models": false
+}

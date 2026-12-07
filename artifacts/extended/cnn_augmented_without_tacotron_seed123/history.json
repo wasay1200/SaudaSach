@@ -1,0 +1,27 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.3532055792954873,
+    "dev_mean_balanced_accuracy_at_zero": 0.8331249999999999
+  },
+  {
+    "epoch": 2,
+    "loss": 0.0412490588310926,
+    "dev_mean_balanced_accuracy_at_zero": 0.8264583333333333
+  },
+  {
+    "epoch": 3,
+    "loss": 0.019765593648533204,
+    "dev_mean_balanced_accuracy_at_zero": 0.8327083333333334
+  },
+  {
+    "epoch": 4,
+    "loss": 0.023678876028608933,
+    "dev_mean_balanced_accuracy_at_zero": 0.8285416666666666
+  },
+  {
+    "epoch": 5,
+    "loss": 0.01959998617127484,
+    "dev_mean_balanced_accuracy_at_zero": 0.8135416666666666
+  }
+]

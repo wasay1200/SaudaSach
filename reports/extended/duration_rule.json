@@ -1,0 +1,13 @@
+{
+  "rule": {
+    "cnn_augmented_seed123": "median",
+    "tcn_augmented_seed123": "mean"
+  },
+  "development_mean_ba_at_zero": {
+    "cnn_augmented_seed123|mean": 0.812013888888889,
+    "cnn_augmented_seed123|median": 0.8122222222222222,
+    "tcn_augmented_seed123|mean": 0.8146527777777779,
+    "tcn_augmented_seed123|median": 0.8137500000000001
+  },
+  "frozen_before_test": true
+}
